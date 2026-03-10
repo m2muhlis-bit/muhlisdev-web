@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Muhlisdev.css">
+</head>
+<body>
+    <header>
+        <div class="logo">MUHLIS <span>DEV</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>MUHAMMAD MUHLIS : Building Digital Foundations.</h1>
+        <p>Strong code,precise design, modern website</p>
+        <button>say hello</button>
+        <script>
+            const button = document.querySelector('button');
+            button.addEventListener('click', () => {
+                alert('Hello, welcome to my website!');
+            });
+        </script>
+        <h2>Work in progress...(skill meter)</h2>
+        <div class="skill-meter-container">
+            <div class="skill-bar">
+                <div class="skill" style="width: 80%;">HTML - 80%</div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill" style="width: 70%;">CSS - 70%</div>
+            </div>
+             <div class="skill-bar">
+                <div class="skill" style="width: 5%;">JavaScript - 5%  </div>
+            </div>
+        </div>
+    </section>
+    <section class="projects">
+        <h1>PROJECT SHOWCASE</h1>
+        <div class="wrapper">
+            <div class="container">
+                <h2>TOBACCO PROCESSING JOURNAL</h2>
+                <p>Jurnal ini dibuat untuk mencatat proses pengolahan tembakau yang saya lakukan setiap hari.</p>
+                <a href="#">View Projects</a>
+            </div>
+            <div class="container">
+                <h2>FITNESS TRACKER</h2>
+                <p>Catatan harian tentang aktivitas kebugaran saya, termasuk latihan, nutrisi, dan kemajuan.</p>
+                <a href="#">View Projects</a>
+            </div>
+            <div class="container">
+                <h2>MUHLISDEV WEBSITE</h2>
+                <p>Ini adalah website pribadi saya yang menampilkan portofolio dan informasi tentang saya.</p>
+                <a href="#">View Projects</a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <p>&copy; 2026 Muhammad Muhlis. All rights reserved.</p>
+    </footer>
+</body>
+</html>

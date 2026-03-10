@@ -1,0 +1,106 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+    flex-wrap: wrap;
+} 
+.container {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.733);
+}
+h1 {
+    color: #333;
+    text-align: center;
+}
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #666;
+}
+a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    transition: 0.3s;
+}
+a:hover {
+    transform:  translate3d(4px, -4px, 0)scale(1.05);
+    color: #021a35;
+    box-shadow: 4px 4px 8px rgba(2, 26, 53, 0.5);
+}
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky; /* Supaya menu ikut saat di-scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: #333;
+}
+
+.logo span { color: #007BFF; } /* Warna biru buat teks 'DEV' */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 60vh; /* Tinggi 60% dari layar */
+    display: flex;
+    flex-direction: column; /* Biar tulisan bertumpuk ke bawah */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #007BFF, #00d4ff); /* Warna gradasi biru */
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 { font-size: 48px; margin-bottom: 10px; }
+.hero p { font-size: 18px; margin-bottom: 30px; }
+
+.hero-btn {
+    padding: 12px 30px;
+    background-color: white;
+    color: #007BFF;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}

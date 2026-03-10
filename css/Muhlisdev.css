@@ -1,0 +1,291 @@
+/* 1. RESET STANDAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Biar hitungan padding gak ngerusak lebar kotak */
+    font-family: 'Poppins', sans-serif; /* Mengaktifkan Poppins ke seluruh web */
+}
+
+body {
+    background-color: #f8f9fa; /* Warna putih keabuan biar mata gak cepat lelah */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. HEADER & NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    flex-wrap: wrap; /* Izinkan menu turun ke bawah jika layar sempit */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #007BFF; /* Warna biru khas developer */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #007BFF;
+}
+/* 3. HERO SECTION */
+.hero {
+    min-height: 80vh; /* Ganti height jadi min-height */
+    padding: 100px 10% 60px 10%; /* Tambah padding atas & bawah agar ada ruang saat melar */
+    display: flex;
+    flex-direction: column; /* Konten bertumpuk ke bawah */
+    justify-content: center; /* Tengah secara vertikal */
+    align-items: center;     /* Tengah secara horizontal */
+    text-align: center;
+    background: linear-gradient(135deg, #007BFF 0%, #00d4ff 100%);
+    color: white;
+}
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    max-width: 800px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* TOMBOL "SAY HELLO" */
+.hero button {
+    padding: 15px 40px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #007BFF;
+    background: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.hero button:hover {
+    transform: scale(1.1); /* Membesar sedikit saat disentuh */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* TEKS WORK IN PROGRESS */
+.hero h2 {
+    margin-top: 50px;
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+/* 4. SKILL METER SECTION */
+.skill-meter-container {
+    width: 90%; /* Gunakan persentase agar menyesuaikan lebar layar */
+    max-width: 5 /* Agar meteran tidak terlalu lebar di layar besar */
+    margin-top: 30px;
+}
+.skill-bar {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.3); /* Warna putih transparan untuk wadah */
+    border-radius: 20px;
+    margin-bottom: 15px;
+    overflow: hidden; /* Biar ujung warna anak tetap bulat mengikuti bapaknya */
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.skill {
+    background-color: white; /* Warna isi meteran */
+    color: #007BFF; /* Warna teks di dalam meteran */
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap; /* Agar teks tidak turun ke bawah saat bar sempit */
+    
+    /* ANIMASI HALUS */
+    transition: width 1.5s ease-in-out; 
+}
+
+/* Memberikan efek sedikit bercahaya pada meteran */
+.skill:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+/* AREA UTAMA PROJECTS */
+.projects {
+    padding: 80px 10%;
+    background-color: #f8f9fa;
+    text-align: center; /* Membuat Judul H1 otomatis ke tengah */
+}
+
+.projects h1 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #222;
+    font-weight: 700;
+}
+
+/* MESIN PENGATUR KARTU (Si Wrapper) */
+.wrapper {
+    display: flex; /* Pakai Flexbox agar berjejer */
+    flex-wrap: wrap; /* Biar kalau layar sempit, kartunya turun ke bawah (responsif) */
+    justify-content: center; /* Membuat kumpulan kartu ada di tengah */
+    gap: 30px; /* Jarak antar kartu agar tidak dempetan */
+}
+
+/* KARTU SATUAN (Si Anak) */
+.container {
+    background: white;
+    width: 350px; /* Lebar kartu yang ideal */
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left; /* Teks di dalam kartu tetap rapi rata kiri */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Bayangan halus */
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column; /* Biar isi kartu (judul, p, link) susun ke bawah */
+    justify-content: space-between; /* Menjaga jarak antar elemen di dalam kartu */
+}
+
+.container:hover {
+    transform: translateY(-10px); /* Efek melayang */
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    border-bottom: 4px solid #007BFF; /* Garis biru pemanis saat disentuh */
+}
+
+.container h2 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.container p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.container a {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #222;
+    color: white;
+    font-size: 0.9rem;
+}
+/* 6. FOOTER SECTION */
+footer {
+    padding: 60px 10% 30px 10%;
+    background-color: #222; /* Warna gelap agar kontras dengan bagian atas */
+    color: white;
+    text-align: center;
+}
+
+.social-icons {
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Jarak antar ikon */
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    transition: 0.4s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* EFEK HOVER IKON */
+.social-icons a:hover {
+    color: #00d4ff; /* Berubah jadi biru muda saat disentuh */
+    transform: translateY(-8px) rotate(360deg); /* Melayang + Berputar! */
+}
+
+footer p {
+    font-size: 0.9rem;
+    opacity: 0.6; /* Membuat teks copyright tidak terlalu mencolok */
+    letter-spacing: 1px;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1); /* Garis tipis pembatas */
+    padding-top: 20px;
+}
+/* KHUSUS LAYAR HP (Responsive) */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 1.8rem; /* Perkecil judul di HP */
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .projects h1 {
+        font-size: 1.8rem;
+    }
+    header {
+        justify-content: center; /* Logo jadi di tengah saat di HP */
+        padding: 15px 5%;
+    }
+
+    .logo {
+        margin-bottom: 15px; /* Kasih jarak antara logo dan menu */
+        width: 100%; /* Paksa logo mengambil satu baris penuh agar menu turun */
+        text-align: center;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        justify-content: center; /* Menu jadi di tengah */
+        gap: 15px; /* Jarak antar menu diperkecil biar muat */
+        padding: 0;
+    }
+
+    nav ul li a {
+        font-size: 0.9rem; /* Perkecil tulisan menu sedikit */
+    }
+    footer {
+        padding: 40px 5% 20px 5%;
+    }
+    
+    .social-icons {
+        gap: 20px;
+    }
+}
